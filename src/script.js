@@ -30,5 +30,5 @@ books.forEach(book => {
 })
 
 console.log("Цены после изменения");
-books.forEach(book => console.log(`${book.name}: ${book.price}`);
-)
+books.forEach(book => console.log(`${book.name}: ${book.price}`));
+
